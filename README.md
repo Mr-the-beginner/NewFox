@@ -75,6 +75,9 @@ A minimal Firefox theme with userContent and userChrome.
 
 ##
 
+<details><summary>How to Uninstall</summary>
+ ## Step 1 - Remove every file you installed
+ 
 <details><summary>Release notes</summary>
  
 1.2.3:
